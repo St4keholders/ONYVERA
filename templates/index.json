@@ -15,21 +15,22 @@
         "show_cinta": true,
         "text": "FREE U.S. SHIPPING ON ORDERS OVER $50",
         "speed": 45,
-        "bg_color": "#1B3A2F",
-        "text_color": "#F6F2E9"
+        "bg_color": "#1b3a2f",
+        "text_color": "#f6f2e9"
       }
     },
     "onv_hero": {
       "type": "onv-hero",
       "settings": {
-        "alt_text": "ONYVERA botanical serum precision brush application on nail",
         "link": "/products/serum-botanico-unas-onyvera",
-        "seo_heading": "Botanical Serum for Dry, Brittle-Looking Nails"
+        "seo_heading": "Botanical Serum for Dry, Brittle-Looking Nails",
+        "alt_text": "ONYVERA botanical serum precision brush application on nail"
       }
     },
     "onv_iconos": {
       "type": "onv-iconos",
       "settings": {
+        "speed": 55,
         "icon_1_text": "Concentrated Botanical Formula",
         "icon_2_text": "Paraben & Sulfate-Free",
         "icon_3_text": "Vegan & Cruelty-Free",
@@ -40,19 +41,23 @@
     "onv_specs": {
       "type": "onv-specs",
       "settings": {
-        "title": "Customer Favorites & Bundles"
+        "title": "Customer Favorites & Bundles",
+        "product": ""
       }
     },
     "onv_banner_body_1": {
       "type": "onv-banner-intermedio",
       "settings": {
+        "desktop_image": "shopify://shop_images/onv-herobody1-phone.webp",
+        "link": "",
         "alt_text": "The ONYVERA routine in four steps: clean, apply, absorb, repeat"
       }
     },
     "onv_prueba_social": {
       "type": "onv-prueba-social",
       "settings": {
-        "eyebrow": "REAL ROUTINE RESULTS"
+        "eyebrow": "REAL ROUTINE RESULTS",
+        "product": ""
       }
     },
     "onv_reviews": {
@@ -135,12 +140,12 @@
     "onv_ingredient_banner": {
       "type": "onv-ingredient-banner",
       "settings": {
+        "alt_text": "Tea tree oil, aloe vera, glycerin, and vitamin E beside ONYVERA bottle",
         "eyebrow": "BOTANICAL TRANSPARENCY",
         "heading": "Five Actives. Ten Ingredients. Nothing Hidden.",
         "text_position": "left",
         "desktop_ratio": "16:9",
-        "link": "/products/serum-botanico-unas-onyvera",
-        "alt_text": "Tea tree oil, aloe vera, glycerin, and vitamin E beside ONYVERA bottle"
+        "link": "/products/serum-botanico-unas-onyvera"
       }
     },
     "onv_ingredientes": {
@@ -211,6 +216,7 @@
         "titulo": "Nourish your nails. Restore your confidence.",
         "texto_boton": "CHOOSE YOUR BUNDLE",
         "enlace_boton": "/products/serum-botanico-unas-onyvera",
+        "imagen": "shopify://shop_images/ONYVERA__testimonios_de_cuidado_para_unas.png",
         "alt_text": "ONYVERA serum bottle held between fingers",
         "posicion_imagen": "derecha"
       }
